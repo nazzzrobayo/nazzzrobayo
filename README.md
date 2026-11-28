@@ -6,16 +6,16 @@ Based in Barcelona, building things out of curiosity.
 
 ### What I'm exploring
 
-- Visual design & creative direction
-- Creative coding & emerging technologies
-- Design research & speculative futures
-- Digital experiences & creative tools
+✦ Visual design & creative direction
+✦ Creative coding & emerging technologies
+✦ Design research & speculative futures
+✦ Digital experiences & creative tools
 
 ### Currently building
 
 **brief.** — A personal intelligence assistant designed to simplify my mornings.
 
-### My playground
+### My playground 𐙚
 
 `Figma` `Adobe CC` `p5.js` `HTML` `CSS` `JavaScript` `Python` `Cursor`
 

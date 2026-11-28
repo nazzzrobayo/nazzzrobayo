@@ -6,9 +6,12 @@ Based in Barcelona, building things out of curiosity.
 
 ### What I'm exploring
 
-✦ Visual design & creative direction
+✦ Visual design & creative direction  
+
 ✦ Creative coding & emerging technologies
-✦ Design research & speculative futures
+  
+✦ Design research & speculative futures  
+
 ✦ Digital experiences & creative tools
 
 ### Currently building

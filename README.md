@@ -21,4 +21,4 @@ Based in Barcelona, building things out of curiosity.
 
 ---
 
-[Portfolio](https://nazzzrobayo.framer.website) · [LinkedIn](https://www.linkedin.com/in/nazaret-robayo) · [X](https://x.com/nazzzrobayo)
+[Portfolio](https://nazzzrobayo.framer.website) · [Building in public](https://x.com/nazzzrobayo)
